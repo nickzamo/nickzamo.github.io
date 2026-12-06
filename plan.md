@@ -431,18 +431,18 @@ portfolio/
 
 ## 19. Definition of Done
 
-- [ ] Landing page completa.
-- [ ] Responsive.
-- [ ] Fotografía original, sin retocar rostro.
-- [ ] ES/EN.
-- [ ] Proyectos reales y sin métricas inventadas.
-- [ ] Links verificados.
-- [ ] SEO básico.
-- [ ] Accessibility checks.
-- [ ] Reduced motion.
-- [ ] Performance checks.
-- [ ] README actualizado.
-- [ ] Deploy exitoso.
+- [ ] Landing page completa. (pendiente: faltan correo y LinkedIn reales en Contacto y empresas/periodos en Experiencia; ver README)
+- [x] Responsive.
+- [ ] Fotografía original, sin retocar rostro. (pendiente: no se puede comprobar por código; el dueño debe confirmar que `public/images/profile.webp` es la foto original)
+- [x] ES/EN.
+- [ ] Proyectos reales y sin métricas inventadas. (pendiente: los 6 repos existen, pero el dueño debe confirmar el valor vigente de "15+ años" y "Web Development Lead")
+- [x] Links verificados.
+- [x] SEO básico.
+- [ ] Accessibility checks. (pendiente: revisión manual correcta, pero falta correr axe/Lighthouse y medir contraste)
+- [x] Reduced motion.
+- [ ] Performance checks. (pendiente: no se ha ejecutado Lighthouse)
+- [x] README actualizado.
+- [x] Deploy exitoso.
 
 ## 20. Reglas del proyecto
 
